@@ -1,0 +1,12 @@
+c
+data structures
+algorithms
+hash table
+pointers
+memory management
+file handling
+git
+debugging
+linux
+multithreading
+problem solving

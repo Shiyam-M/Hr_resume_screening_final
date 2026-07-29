@@ -1,0 +1,23 @@
+Priya Nair
+Web Development Intern
+
+Summary:
+Enthusiastic web developer with a focus on frontend technologies and
+responsive design. Some exposure to backend scripting and basic version
+control practices during coursework.
+
+Technical Skills:
+HTML, CSS, JavaScript, React, responsive design, UI UX design, figma,
+basic git, REST APIs, node js, express, mongodb, agile methodology,
+communication, teamwork.
+
+Projects:
+Built a portfolio website using React and deployed it with continuous
+integration. Collaborated on a group project building a REST API with
+node js and express, using git for version control and basic issue
+tracking in an agile sprint workflow.
+
+Experience:
+Interned at a startup building customer facing dashboards in React,
+focusing on UI UX polish and responsive design across devices. Wrote
+some documentation and participated in sprint planning meetings.

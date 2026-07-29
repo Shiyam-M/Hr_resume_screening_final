@@ -1,0 +1,26 @@
+Arjun Mehta
+Software Engineering Intern
+
+Summary:
+Final year computer science student with strong hands-on experience in C
+programming, data structures and algorithms. Comfortable working close to
+the metal with manual memory management, pointers, and low level file
+handling. Familiar with debugging tools and version control workflows.
+
+Technical Skills:
+C, data structures, algorithms, hash table implementations, linked lists,
+trees, pointers, memory management, dynamic allocation, file handling,
+git, github, debugging with gdb, valgrind, linux, bash scripting,
+multithreading with pthreads, problem solving, competitive programming.
+
+Projects:
+Built a custom hash table library in C supporting collision handling via
+separate chaining. Implemented a multithreaded producer-consumer pipeline
+using pthreads and mutex locks. Wrote a command line file handling utility
+for log rotation on linux, tracked with git throughout development.
+
+Experience:
+Contributed to an open source C project focused on algorithms and data
+structures, fixing memory leaks found through valgrind and improving test
+coverage. Regularly practiced debugging using gdb breakpoints and watch
+expressions.
